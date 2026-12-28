@@ -1,0 +1,738 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-09T23:14:48Z",
+  "title": "Design System: Titulación Virtual",
+  "extensions": {
+    "colorMeta": {
+      "indigo": {
+        "role": "primary",
+        "displayName": "Índigo de tinte natural",
+        "canonical": "#1e2a57",
+        "oklch": "oklch(30.1% 0.082 269.7)",
+        "tonalRamp": [
+          "oklch(15.0% 0.025 269.7)",
+          "oklch(26.4% 0.044 269.7)",
+          "oklch(37.9% 0.062 269.7)",
+          "oklch(49.3% 0.081 269.7)",
+          "oklch(60.7% 0.081 269.7)",
+          "oklch(72.1% 0.062 269.7)",
+          "oklch(83.6% 0.044 269.7)",
+          "oklch(95.0% 0.025 269.7)"
+        ]
+      },
+      "indigo-2": {
+        "role": "primary",
+        "displayName": "Índigo trama",
+        "canonical": "#2a376b",
+        "oklch": "oklch(35.4% 0.091 270.6)",
+        "tonalRamp": [
+          "oklch(15.0% 0.027 270.6)",
+          "oklch(26.4% 0.048 270.6)",
+          "oklch(37.9% 0.069 270.6)",
+          "oklch(49.3% 0.090 270.6)",
+          "oklch(60.7% 0.090 270.6)",
+          "oklch(72.1% 0.069 270.6)",
+          "oklch(83.6% 0.048 270.6)",
+          "oklch(95.0% 0.027 270.6)"
+        ]
+      },
+      "indigo-claro": {
+        "role": "primary",
+        "displayName": "Índigo claro",
+        "canonical": "#e6e8f2",
+        "oklch": "oklch(93.2% 0.014 277.1)",
+        "tonalRamp": [
+          "oklch(15.0% 0.004 277.1)",
+          "oklch(26.4% 0.007 277.1)",
+          "oklch(37.9% 0.010 277.1)",
+          "oklch(49.3% 0.013 277.1)",
+          "oklch(60.7% 0.013 277.1)",
+          "oklch(72.1% 0.010 277.1)",
+          "oklch(83.6% 0.007 277.1)",
+          "oklch(95.0% 0.004 277.1)"
+        ]
+      },
+      "indigo-borde": {
+        "role": "primary",
+        "displayName": "Índigo borde",
+        "canonical": "#2f3c72",
+        "oklch": "oklch(37.4% 0.094 271.1)",
+        "tonalRamp": [
+          "oklch(15.0% 0.028 271.1)",
+          "oklch(26.4% 0.050 271.1)",
+          "oklch(37.9% 0.071 271.1)",
+          "oklch(49.3% 0.092 271.1)",
+          "oklch(60.7% 0.092 271.1)",
+          "oklch(72.1% 0.071 271.1)",
+          "oklch(83.6% 0.050 271.1)",
+          "oklch(95.0% 0.028 271.1)"
+        ]
+      },
+      "indigo-anillo": {
+        "role": "primary",
+        "displayName": "Índigo anillo",
+        "canonical": "#8d9bd0",
+        "oklch": "oklch(69.8% 0.080 272.8)",
+        "tonalRamp": [
+          "oklch(15.0% 0.024 272.8)",
+          "oklch(26.4% 0.042 272.8)",
+          "oklch(37.9% 0.060 272.8)",
+          "oklch(49.3% 0.079 272.8)",
+          "oklch(60.7% 0.079 272.8)",
+          "oklch(72.1% 0.060 272.8)",
+          "oklch(83.6% 0.042 272.8)",
+          "oklch(95.0% 0.024 272.8)"
+        ]
+      },
+      "urdimbre": {
+        "role": "neutral",
+        "displayName": "Urdimbre sin teñir",
+        "canonical": "#f4f2ed",
+        "oklch": "oklch(96.1% 0.007 88.6)",
+        "tonalRamp": [
+          "oklch(15.0% 0.002 88.6)",
+          "oklch(26.4% 0.004 88.6)",
+          "oklch(37.9% 0.005 88.6)",
+          "oklch(49.3% 0.007 88.6)",
+          "oklch(60.7% 0.007 88.6)",
+          "oklch(72.1% 0.005 88.6)",
+          "oklch(83.6% 0.004 88.6)",
+          "oklch(95.0% 0.002 88.6)"
+        ]
+      },
+      "hoja": {
+        "role": "neutral",
+        "displayName": "Hoja",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "oklch(15.0% 0.000 89.9)",
+          "oklch(26.4% 0.000 89.9)",
+          "oklch(37.9% 0.000 89.9)",
+          "oklch(49.3% 0.000 89.9)",
+          "oklch(60.7% 0.000 89.9)",
+          "oklch(72.1% 0.000 89.9)",
+          "oklch(83.6% 0.000 89.9)",
+          "oklch(95.0% 0.000 89.9)"
+        ]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "#1c1a19",
+        "oklch": "oklch(22.0% 0.004 48.6)",
+        "tonalRamp": [
+          "oklch(15.0% 0.001 48.6)",
+          "oklch(26.4% 0.002 48.6)",
+          "oklch(37.9% 0.003 48.6)",
+          "oklch(49.3% 0.004 48.6)",
+          "oklch(60.7% 0.004 48.6)",
+          "oklch(72.1% 0.003 48.6)",
+          "oklch(83.6% 0.002 48.6)",
+          "oklch(95.0% 0.001 48.6)"
+        ]
+      },
+      "tinta-suave": {
+        "role": "neutral",
+        "displayName": "Tinta suave",
+        "canonical": "#5b5650",
+        "oklch": "oklch(45.6% 0.012 72.5)",
+        "tonalRamp": [
+          "oklch(15.0% 0.003 72.5)",
+          "oklch(26.4% 0.006 72.5)",
+          "oklch(37.9% 0.009 72.5)",
+          "oklch(49.3% 0.011 72.5)",
+          "oklch(60.7% 0.011 72.5)",
+          "oklch(72.1% 0.009 72.5)",
+          "oklch(83.6% 0.006 72.5)",
+          "oklch(95.0% 0.003 72.5)"
+        ]
+      },
+      "papel-claro": {
+        "role": "neutral",
+        "displayName": "Papel claro",
+        "canonical": "#f7f6f2",
+        "oklch": "oklch(97.3% 0.005 95.1)",
+        "tonalRamp": [
+          "oklch(15.0% 0.002 95.1)",
+          "oklch(26.4% 0.003 95.1)",
+          "oklch(37.9% 0.004 95.1)",
+          "oklch(49.3% 0.005 95.1)",
+          "oklch(60.7% 0.005 95.1)",
+          "oklch(72.1% 0.004 95.1)",
+          "oklch(83.6% 0.003 95.1)",
+          "oklch(95.0% 0.002 95.1)"
+        ]
+      },
+      "lino": {
+        "role": "neutral",
+        "displayName": "Lino",
+        "canonical": "#e9e5dc",
+        "oklch": "oklch(92.3% 0.013 86.8)",
+        "tonalRamp": [
+          "oklch(15.0% 0.004 86.8)",
+          "oklch(26.4% 0.007 86.8)",
+          "oklch(37.9% 0.010 86.8)",
+          "oklch(49.3% 0.013 86.8)",
+          "oklch(60.7% 0.013 86.8)",
+          "oklch(72.1% 0.010 86.8)",
+          "oklch(83.6% 0.007 86.8)",
+          "oklch(95.0% 0.004 86.8)"
+        ]
+      },
+      "lino-tenue": {
+        "role": "neutral",
+        "displayName": "Lino tenue",
+        "canonical": "#ebe7df",
+        "oklch": "oklch(92.9% 0.012 84.6)",
+        "tonalRamp": [
+          "oklch(15.0% 0.003 84.6)",
+          "oklch(26.4% 0.006 84.6)",
+          "oklch(37.9% 0.009 84.6)",
+          "oklch(49.3% 0.011 84.6)",
+          "oklch(60.7% 0.011 84.6)",
+          "oklch(72.1% 0.009 84.6)",
+          "oklch(83.6% 0.006 84.6)",
+          "oklch(95.0% 0.003 84.6)"
+        ]
+      },
+      "hilo-borde": {
+        "role": "neutral",
+        "displayName": "Hilo borde",
+        "canonical": "#dcd6cb",
+        "oklch": "oklch(87.8% 0.016 82.8)",
+        "tonalRamp": [
+          "oklch(15.0% 0.005 82.8)",
+          "oklch(26.4% 0.009 82.8)",
+          "oklch(37.9% 0.012 82.8)",
+          "oklch(49.3% 0.016 82.8)",
+          "oklch(60.7% 0.016 82.8)",
+          "oklch(72.1% 0.012 82.8)",
+          "oklch(83.6% 0.009 82.8)",
+          "oklch(95.0% 0.005 82.8)"
+        ]
+      },
+      "hilo-campo": {
+        "role": "neutral",
+        "displayName": "Hilo campo",
+        "canonical": "#d2cbbf",
+        "oklch": "oklch(84.4% 0.018 81.3)",
+        "tonalRamp": [
+          "oklch(15.0% 0.005 81.3)",
+          "oklch(26.4% 0.010 81.3)",
+          "oklch(37.9% 0.014 81.3)",
+          "oklch(49.3% 0.018 81.3)",
+          "oklch(60.7% 0.018 81.3)",
+          "oklch(72.1% 0.014 81.3)",
+          "oklch(83.6% 0.010 81.3)",
+          "oklch(95.0% 0.005 81.3)"
+        ]
+      },
+      "hilo-crudo": {
+        "role": "neutral",
+        "displayName": "Hilo crudo",
+        "canonical": "#b9b1a3",
+        "oklch": "oklch(76.3% 0.022 81.8)",
+        "tonalRamp": [
+          "oklch(15.0% 0.006 81.8)",
+          "oklch(26.4% 0.011 81.8)",
+          "oklch(37.9% 0.016 81.8)",
+          "oklch(49.3% 0.021 81.8)",
+          "oklch(60.7% 0.021 81.8)",
+          "oklch(72.1% 0.016 81.8)",
+          "oklch(83.6% 0.011 81.8)",
+          "oklch(95.0% 0.006 81.8)"
+        ]
+      },
+      "anillo": {
+        "role": "neutral",
+        "displayName": "Anillo de foco",
+        "canonical": "#4a5a96",
+        "oklch": "oklch(48.3% 0.099 271.0)",
+        "tonalRamp": [
+          "oklch(15.0% 0.030 271.0)",
+          "oklch(26.4% 0.052 271.0)",
+          "oklch(37.9% 0.075 271.0)",
+          "oklch(49.3% 0.097 271.0)",
+          "oklch(60.7% 0.097 271.0)",
+          "oklch(72.1% 0.075 271.0)",
+          "oklch(83.6% 0.052 271.0)",
+          "oklch(95.0% 0.030 271.0)"
+        ]
+      },
+      "cochinilla": {
+        "role": "secondary",
+        "displayName": "Cochinilla",
+        "canonical": "#9b1b30",
+        "oklch": "oklch(45.1% 0.162 18.7)",
+        "tonalRamp": [
+          "oklch(15.0% 0.048 18.7)",
+          "oklch(26.4% 0.085 18.7)",
+          "oklch(37.9% 0.122 18.7)",
+          "oklch(49.3% 0.159 18.7)",
+          "oklch(60.7% 0.159 18.7)",
+          "oklch(72.1% 0.122 18.7)",
+          "oklch(83.6% 0.085 18.7)",
+          "oklch(95.0% 0.048 18.7)"
+        ]
+      },
+      "cochinilla-soft": {
+        "role": "secondary",
+        "displayName": "Cochinilla tenue",
+        "canonical": "#f6e1e4",
+        "oklch": "oklch(92.8% 0.023 7.7)",
+        "tonalRamp": [
+          "oklch(15.0% 0.007 7.7)",
+          "oklch(26.4% 0.012 7.7)",
+          "oklch(37.9% 0.018 7.7)",
+          "oklch(49.3% 0.023 7.7)",
+          "oklch(60.7% 0.023 7.7)",
+          "oklch(72.1% 0.018 7.7)",
+          "oklch(83.6% 0.012 7.7)",
+          "oklch(95.0% 0.007 7.7)"
+        ]
+      },
+      "qolle": {
+        "role": "tertiary",
+        "displayName": "Q'olle",
+        "canonical": "#e2a42b",
+        "oklch": "oklch(75.9% 0.146 78.8)",
+        "tonalRamp": [
+          "oklch(15.0% 0.044 78.8)",
+          "oklch(26.4% 0.077 78.8)",
+          "oklch(37.9% 0.110 78.8)",
+          "oklch(49.3% 0.144 78.8)",
+          "oklch(60.7% 0.144 78.8)",
+          "oklch(72.1% 0.110 78.8)",
+          "oklch(83.6% 0.077 78.8)",
+          "oklch(95.0% 0.044 78.8)"
+        ]
+      },
+      "qolle-ink": {
+        "role": "tertiary",
+        "displayName": "Q'olle tinta",
+        "canonical": "#7a4f00",
+        "oklch": "oklch(46.4% 0.099 73.2)",
+        "tonalRamp": [
+          "oklch(15.0% 0.030 73.2)",
+          "oklch(26.4% 0.052 73.2)",
+          "oklch(37.9% 0.075 73.2)",
+          "oklch(49.3% 0.097 73.2)",
+          "oklch(60.7% 0.097 73.2)",
+          "oklch(72.1% 0.075 73.2)",
+          "oklch(83.6% 0.052 73.2)",
+          "oklch(95.0% 0.030 73.2)"
+        ]
+      },
+      "qolle-soft": {
+        "role": "tertiary",
+        "displayName": "Q'olle tenue",
+        "canonical": "#fbefd3",
+        "oklch": "oklch(95.4% 0.039 87.6)",
+        "tonalRamp": [
+          "oklch(15.0% 0.012 87.6)",
+          "oklch(26.4% 0.021 87.6)",
+          "oklch(37.9% 0.029 87.6)",
+          "oklch(49.3% 0.038 87.6)",
+          "oklch(60.7% 0.038 87.6)",
+          "oklch(72.1% 0.029 87.6)",
+          "oklch(83.6% 0.021 87.6)",
+          "oklch(95.0% 0.012 87.6)"
+        ]
+      },
+      "chilca": {
+        "role": "tertiary",
+        "displayName": "Chilca",
+        "canonical": "#4e7d3a",
+        "oklch": "oklch(53.9% 0.110 137.2)",
+        "tonalRamp": [
+          "oklch(15.0% 0.033 137.2)",
+          "oklch(26.4% 0.058 137.2)",
+          "oklch(37.9% 0.083 137.2)",
+          "oklch(49.3% 0.108 137.2)",
+          "oklch(60.7% 0.108 137.2)",
+          "oklch(72.1% 0.083 137.2)",
+          "oklch(83.6% 0.058 137.2)",
+          "oklch(95.0% 0.033 137.2)"
+        ]
+      },
+      "chilca-ink": {
+        "role": "tertiary",
+        "displayName": "Chilca tinta",
+        "canonical": "#2f5a22",
+        "oklch": "oklch(42.2% 0.098 139.0)",
+        "tonalRamp": [
+          "oklch(15.0% 0.029 139.0)",
+          "oklch(26.4% 0.052 139.0)",
+          "oklch(37.9% 0.074 139.0)",
+          "oklch(49.3% 0.097 139.0)",
+          "oklch(60.7% 0.097 139.0)",
+          "oklch(72.1% 0.074 139.0)",
+          "oklch(83.6% 0.052 139.0)",
+          "oklch(95.0% 0.029 139.0)"
+        ]
+      },
+      "chilca-soft": {
+        "role": "tertiary",
+        "displayName": "Chilca tenue",
+        "canonical": "#e3eedc",
+        "oklch": "oklch(93.6% 0.027 133.0)",
+        "tonalRamp": [
+          "oklch(15.0% 0.008 133.0)",
+          "oklch(26.4% 0.014 133.0)",
+          "oklch(37.9% 0.020 133.0)",
+          "oklch(49.3% 0.026 133.0)",
+          "oklch(60.7% 0.026 133.0)",
+          "oklch(72.1% 0.020 133.0)",
+          "oklch(83.6% 0.014 133.0)",
+          "oklch(95.0% 0.008 133.0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Etapa actual o nombre del egresado en el bloque índigo; lema del login. Uno por pantalla. 1.875rem en el celular."
+      },
+      "dato": {
+        "displayName": "Dato",
+        "purpose": "El único dato grande de una pantalla (tiempo promedio hasta el título)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Título de página en pantallas sin bloque índigo."
+      },
+      "cifra": {
+        "displayName": "Cifra",
+        "purpose": "Valores de la franja de cifras y conteos del panel."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Títulos de tarjeta."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto corriente, celdas y filas."
+      },
+      "body-secundario": {
+        "displayName": "Body secundario",
+        "purpose": "Sublíneas de fila, etiquetas y detalles de cifras."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Pills de estado y contadores."
+      },
+      "leyenda": {
+        "displayName": "Leyenda",
+        "purpose": "Leyenda de la banda de pallay; iniciales en tablas."
+      },
+      "codigo": {
+        "displayName": "Código",
+        "purpose": "Código EXP y N.° de registro: Archivo comprimido con cifras tabulares, no monoespaciada."
+      }
+    },
+    "shadows": [
+      {
+        "name": "roce",
+        "value": "0 1px 2px 0 rgb(0 0 0 / 0.05)",
+        "purpose": "Botones con fondo, contorno, campos y control segmentado."
+      },
+      {
+        "name": "hoja-apoyada",
+        "value": "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)",
+        "purpose": "Tarjetas y área de trabajo inset."
+      },
+      {
+        "name": "anillo-foco",
+        "value": "0 0 0 3px rgb(74 90 150 / 0.5)",
+        "purpose": "Foco visible en botones, campos y pestañas, con borde en color anillo."
+      },
+      {
+        "name": "anillo-nudo",
+        "value": "0 0 0 2px <color del fondo>",
+        "purpose": "Separa el nudo de observación de la banda (índigo sobre índigo, hoja sobre claro)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "pallay-tejer",
+        "value": "220ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "El segmento en curso se teje de izquierda a derecha (clip-path) al cargar; ninguna animación con prefers-reduced-motion."
+      },
+      {
+        "name": "transicion-color",
+        "value": "150ms cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Cambios de color en hover de filas, pestañas y botones (transición por defecto de Tailwind)."
+      },
+      {
+        "name": "presion",
+        "value": "translateY(1px)",
+        "purpose": "Botón presionado."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ],
+    "browserSurfaces": {
+      "selection": "background: color-mix(in oklab, var(--qolle) 55%, white); color: var(--indigo)",
+      "caret": "caret-color: var(--cochinilla) en input y textarea",
+      "scrollbar": "scrollbar-color: #c7bfb1 transparent; scrollbar-width: thin",
+      "tapHighlight": "transparent",
+      "linkUnderlineOffset": "4px",
+      "themeColor": "#1e2a57"
+    },
+    "pallay": {
+      "segments": 6,
+      "sizes": {
+        "lg": {
+          "height": "36px",
+          "gap": "4px",
+          "orilla": "3px",
+          "legend": true
+        },
+        "sm": {
+          "height": "10px",
+          "width": "96px",
+          "gap": "2px",
+          "orilla": "1px",
+          "legend": false
+        }
+      },
+      "warp": {
+        "indigo": "rgb(230 232 242 / 0.4)",
+        "claro": "rgb(28 26 25 / 0.28)",
+        "pattern": "repeating-linear-gradient(90deg, var(--warp) 0 1px, transparent 1px 5px)"
+      },
+      "states": {
+        "completada": "segmento tejido entero",
+        "en_curso": "mitad izquierda tejida, mitad derecha en hilos",
+        "pendiente": "solo hilos de urdimbre"
+      },
+      "motifs": {
+        "m0": "rombo: fondo cochinilla, rombos q'olle, orillas q'olle",
+        "m1": "k'ewe en zigzag: fondo chilca, zigzag urdimbre y q'olle, orillas urdimbre",
+        "m2": "escalonado: fondo q'olle, escalones cochinilla con centro índigo, orillas cochinilla"
+      },
+      "motifRotation": "índice de etapa mod 3",
+      "knot": {
+        "color": "cochinilla",
+        "size": {
+          "lg": "10px",
+          "sm": "6px"
+        },
+        "ring": "2px del color del fondo"
+      },
+      "legend": [
+        "Solicitud",
+        "Requisitos",
+        "Documentos",
+        "Evaluación",
+        "Aprobación",
+        "Título"
+      ]
+    },
+    "estadoTintes": {
+      "chilca": [
+        "aprobado",
+        "validado",
+        "completada",
+        "titulado"
+      ],
+      "qolle": [
+        "presentado",
+        "registrado",
+        "en_revision",
+        "en_curso",
+        "en_tramite"
+      ],
+      "cochinilla": [
+        "observado"
+      ],
+      "urdimbre": [
+        "pendiente"
+      ],
+      "indigo": [
+        "culminado"
+      ]
+    }
+  },
+  "components": [
+    {
+      "name": "Botón principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "La única acción principal de una pantalla sobre urdimbre.",
+      "html": "<button class=\"ds-btn-primary\">Ingresar</button>",
+      "css": ".ds-btn-primary { font-family: var(--font-archivo, Archivo), ui-sans-serif, system-ui, sans-serif; height: 36px; padding: 0 16px; border: 1px solid transparent; border-radius: 0.32rem; background: var(--indigo, #1e2a57); color: #f7f6f2; font-size: 14px; font-weight: 500; box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05); cursor: pointer; transition: background-color .15s, box-shadow .15s; } .ds-btn-primary:hover { background: rgb(30 42 87 / 0.9); } .ds-btn-primary:focus-visible { outline: none; border-color: #4a5a96; box-shadow: 0 0 0 3px rgb(74 90 150 / 0.5); } .ds-btn-primary:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Botón atender",
+      "kind": "button",
+      "refersTo": "button-atender",
+      "description": "Sustituye al principal cuando algo debe corregirse.",
+      "html": "<button class=\"ds-btn-atender\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3v12\"/><path d=\"m17 8-5-5-5 5\"/><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/></svg>Subir corrección</button>",
+      "css": ".ds-btn-atender { font-family: var(--font-archivo, Archivo), ui-sans-serif, system-ui, sans-serif; display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 16px; border: 1px solid transparent; border-radius: 0.32rem; background: var(--cochinilla, #9b1b30); color: #fff; font-size: 14px; font-weight: 500; box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05); cursor: pointer; transition: background-color .15s; } .ds-btn-atender:hover { background: rgb(155 27 48 / 0.9); } .ds-btn-atender:focus-visible { outline: none; border-color: #4a5a96; box-shadow: 0 0 0 3px rgb(74 90 150 / 0.5); } .ds-btn-atender:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Acciones sobre índigo",
+      "kind": "button",
+      "refersTo": "button-inverse",
+      "description": "Inverso para la acción principal dentro del bloque índigo; fantasma inverso para las secundarias.",
+      "html": "<div class=\"ds-inv-wrap\"><button class=\"ds-btn-ghost-inv\">Ficha</button><button class=\"ds-btn-inverse\">Completar etapa →</button></div>",
+      "css": ".ds-inv-wrap { display: flex; gap: 8px; padding: 20px; background: var(--indigo, #1e2a57); border-radius: 0.4rem; } .ds-btn-inverse, .ds-btn-ghost-inv { font-family: var(--font-archivo, Archivo), ui-sans-serif, system-ui, sans-serif; height: 36px; padding: 0 16px; border: 1px solid transparent; border-radius: 0.32rem; font-size: 14px; font-weight: 500; cursor: pointer; transition: background-color .15s; } .ds-btn-inverse { background: #fff; color: var(--indigo, #1e2a57); box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05); } .ds-btn-inverse:hover { background: rgb(255 255 255 / 0.9); } .ds-btn-ghost-inv { background: transparent; color: #fff; } .ds-btn-ghost-inv:hover { background: var(--indigo-2, #2a376b); } .ds-btn-inverse:focus-visible, .ds-btn-ghost-inv:focus-visible { outline: none; box-shadow: 0 0 0 3px rgb(141 155 208 / 0.6); }"
+    },
+    {
+      "name": "Pills de estado",
+      "kind": "chip",
+      "refersTo": "pildora-aprobado",
+      "description": "Un tinte e icono por estado: chilca aprueba, q'olle avanza, cochinilla atiende, urdimbre espera, índigo culmina.",
+      "html": "<div class=\"ds-pills\"><span class=\"ds-pill ds-pill-ok\">Aprobado</span><span class=\"ds-pill ds-pill-curso\">En revisión</span><span class=\"ds-pill ds-pill-atender\">Observado</span><span class=\"ds-pill ds-pill-pend\">Pendiente</span><span class=\"ds-pill ds-pill-fin\">Culminado</span></div>",
+      "css": ".ds-pills { display: flex; flex-wrap: wrap; gap: 8px; } .ds-pill { font-family: var(--font-archivo, Archivo), ui-sans-serif, system-ui, sans-serif; display: inline-flex; align-items: center; height: 24px; padding: 0 8px; border-radius: 4px; font-size: 12px; font-weight: 600; white-space: nowrap; } .ds-pill-ok { background: var(--chilca-soft, #e3eedc); color: var(--chilca-ink, #2f5a22); } .ds-pill-curso { background: var(--qolle-soft, #fbefd3); color: var(--qolle-ink, #7a4f00); } .ds-pill-atender { background: var(--cochinilla-soft, #f6e1e4); color: var(--cochinilla, #9b1b30); } .ds-pill-pend { background: #ebe7df; color: #5b5650; } .ds-pill-fin { background: rgb(30 42 87 / 0.1); color: var(--indigo, #1e2a57); }"
+    },
+    {
+      "name": "Campo de texto",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Campo con hilo, foco en anillo índigo y cursor cochinilla.",
+      "html": "<input class=\"ds-input\" placeholder=\"Filtrar por código, nombre o DNI…\" />",
+      "css": ".ds-input { font-family: var(--font-archivo, Archivo), ui-sans-serif, system-ui, sans-serif; width: 280px; height: 36px; padding: 4px 12px; border: 1px solid #d2cbbf; border-radius: 0.32rem; background: transparent; color: #1c1a19; font-size: 14px; box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05); caret-color: var(--cochinilla, #9b1b30); outline: none; transition: border-color .15s, box-shadow .15s; } .ds-input::placeholder { color: #5b5650; } .ds-input:focus-visible { border-color: #4a5a96; box-shadow: 0 0 0 3px rgb(74 90 150 / 0.5); }"
+    },
+    {
+      "name": "Pestañas de subrayado",
+      "kind": "nav",
+      "refersTo": "pestana-activa",
+      "description": "Pestañas por URL: subrayado índigo bajo la activa y contador tabular; envuelven en el celular.",
+      "html": "<nav class=\"ds-tabs\"><a class=\"ds-tab ds-tab-on\" href=\"#\">Todos <span class=\"ds-count\">13</span></a><a class=\"ds-tab\" href=\"#\">Por revisar <span class=\"ds-count\">2</span></a><a class=\"ds-tab\" href=\"#\">Observados <span class=\"ds-count\">1</span></a></nav>",
+      "css": ".ds-tabs { font-family: var(--font-archivo, Archivo), ui-sans-serif, system-ui, sans-serif; display: flex; flex-wrap: wrap; gap: 0 4px; border-bottom: 1px solid #dcd6cb; } .ds-tab { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 12px; margin-bottom: -1px; border-bottom: 2px solid transparent; color: #5b5650; font-size: 14px; font-weight: 500; text-decoration: none; transition: color .15s, border-color .15s; } .ds-tab:hover { color: #1c1a19; border-bottom-color: #dcd6cb; } .ds-tab:focus-visible { outline: none; box-shadow: 0 0 0 3px rgb(74 90 150 / 0.5); } .ds-tab-on, .ds-tab-on:hover { color: #1c1a19; border-bottom-color: var(--indigo, #1e2a57); } .ds-count { padding: 0 6px; border-radius: 4px; background: #ebe7df; color: #5b5650; font-size: 12px; line-height: 20px; font-variant-numeric: tabular-nums; } .ds-tab-on .ds-count { background: var(--indigo, #1e2a57); color: #f7f6f2; }"
+    },
+    {
+      "name": "Barra lateral índigo",
+      "kind": "nav",
+      "refersTo": "sidebar",
+      "description": "Marco índigo con marca, grupos y el ítem activo en índigo trama.",
+      "html": "<aside class=\"ds-side\"><div class=\"ds-brand\"><svg viewBox=\"0 0 32 32\" width=\"32\" height=\"32\" aria-hidden=\"true\"><rect width=\"32\" height=\"32\" rx=\"6\" fill=\"#e2a42b\"/><path d=\"M16 4 28 16 16 28 4 16Z\" fill=\"#9b1b30\"/><path d=\"M16 9.5 22.5 16 16 22.5 9.5 16Z\" fill=\"#e2a42b\"/><path d=\"M16 13 19 16 16 19 13 16Z\" fill=\"#1e2a57\"/></svg><span><b>Titulación Virtual</b><small>EES-A · Secretaría</small></span></div><p class=\"ds-group\">Gestión</p><a class=\"ds-item ds-item-on\" href=\"#\">Expedientes<span>2</span></a><a class=\"ds-item\" href=\"#\">Catálogo de requisitos</a></aside>",
+      "css": ".ds-side { font-family: var(--font-archivo, Archivo), ui-sans-serif, system-ui, sans-serif; width: 240px; padding: 12px; background: var(--indigo, #1e2a57); color: #e6e8f2; font-size: 14px; } .ds-brand { display: flex; gap: 8px; align-items: center; padding: 8px; } .ds-brand span { display: grid; line-height: 1.25; } .ds-brand b { color: #fff; font-weight: 600; font-stretch: 116%; letter-spacing: -0.015em; } .ds-brand small { font-size: 12px; color: rgb(230 232 242 / 0.7); } .ds-group { margin: 16px 8px 4px; font-size: 12px; color: rgb(230 232 242 / 0.7); } .ds-item { display: flex; justify-content: space-between; align-items: center; height: 32px; padding: 0 8px; border-radius: 0.32rem; color: #e6e8f2; text-decoration: none; transition: background-color .15s; } .ds-item span { font-size: 12px; font-variant-numeric: tabular-nums; } .ds-item:hover, .ds-item-on { background: var(--indigo-2, #2a376b); color: #fff; } .ds-item-on { font-weight: 500; } .ds-item:focus-visible { outline: none; box-shadow: 0 0 0 2px #8d9bd0; }"
+    },
+    {
+      "name": "Banda de pallay",
+      "kind": "custom",
+      "refersTo": "banda-pallay-lg",
+      "description": "Firma del sistema: seis etapas tejidas; completada entera, en curso a medias con el nudo de observación, pendientes en hilos.",
+      "html": "<div class=\"ds-pallay-wrap\"><div class=\"ds-pallay\" role=\"img\" aria-label=\"Etapa 3 de 6: Revisión documental, con observación abierta\"><span class=\"ds-seg ds-m0\"></span><span class=\"ds-seg ds-m1\"></span><span class=\"ds-seg ds-curso\"><i class=\"ds-m2\"></i><b class=\"ds-nudo\"></b></span><span class=\"ds-seg ds-pend\"></span><span class=\"ds-seg ds-pend\"></span><span class=\"ds-seg ds-pend\"></span></div><div class=\"ds-leyenda\"><span>Solicitud</span><span>Requisitos</span><span class=\"ds-on\">Documentos</span><span>Evaluación</span><span>Aprobación</span><span>Título</span></div></div>",
+      "css": ".ds-pallay-wrap { font-family: var(--font-archivo, Archivo), ui-sans-serif, system-ui, sans-serif; --warp: rgb(230 232 242 / 0.4); --orilla: 3px; padding: 24px; background: var(--indigo, #1e2a57); border-radius: 0.4rem; --qolle: #e2a42b; --cochinilla: #9b1b30; --chilca: #4e7d3a; --urdimbre: #f4f2ed; } .ds-pallay { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; height: 36px; } .ds-seg { position: relative; overflow: hidden; border-radius: 2px; } .ds-pend, .ds-curso { background: repeating-linear-gradient(90deg, var(--warp) 0 1px, transparent 1px 5px); } .ds-curso > i { position: absolute; inset: 0 50% 0 0; animation: ds-tejer 220ms cubic-bezier(0.16, 1, 0.3, 1) both; } @keyframes ds-tejer { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } } @media (prefers-reduced-motion: reduce) { .ds-curso > i { animation: none; } } .ds-m0 { background: background:\n      linear-gradient(var(--qolle) 0 0) top / 100% var(--orilla, 3px) no-repeat,\n      linear-gradient(var(--qolle) 0 0) bottom / 100% var(--orilla, 3px) no-repeat,\n      url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%239b1b30'/%3E%3Cpath d='M12 3 21 12 12 21 3 12Z' fill='%23e2a42b'/%3E%3Cpath d='M12 7.5 16.5 12 12 16.5 7.5 12Z' fill='%239b1b30'/%3E%3Cpath d='M12 10.5 13.5 12 12 13.5 10.5 12Z' fill='%23f4f2ed'/%3E%3C/svg%3E\") center / auto calc(100% - 2 * var(--orilla, 3px)) repeat-x,\n      var(--cochinilla); } .ds-m1 { background: background:\n      linear-gradient(var(--urdimbre) 0 0) top / 100% var(--orilla, 3px) no-repeat,\n      linear-gradient(var(--urdimbre) 0 0) bottom / 100% var(--orilla, 3px) no-repeat,\n      url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%234e7d3a'/%3E%3Cpath d='M0 16 6 7 12 16 18 7 24 16' fill='none' stroke='%23f4f2ed' stroke-width='3.2'/%3E%3Cpath d='M0 22 6 13 12 22 18 13 24 22' fill='none' stroke='%23e2a42b' stroke-width='1.6'/%3E%3C/svg%3E\") center / auto calc(100% - 2 * var(--orilla, 3px)) repeat-x,\n      var(--chilca); } .ds-m2 { background: background:\n      linear-gradient(var(--cochinilla) 0 0) top / 100% var(--orilla, 3px) no-repeat,\n      linear-gradient(var(--cochinilla) 0 0) bottom / 100% var(--orilla, 3px) no-repeat,\n      url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23e2a42b'/%3E%3Cpath d='M2 20H22V16H18V12H15V8H9V12H6V16H2Z' fill='%239b1b30'/%3E%3Cpath d='M10 12H14V16H10Z' fill='%231e2a57'/%3E%3C/svg%3E\") center / auto calc(100% - 2 * var(--orilla, 3px)) repeat-x,\n      var(--qolle); } .ds-nudo { position: absolute; top: 50%; left: 50%; width: 10px; height: 10px; transform: translateY(-50%); border-radius: 9999px; background: #9b1b30; box-shadow: 0 0 0 2px #1e2a57; } .ds-leyenda { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; margin-top: 6px; font-size: 11px; line-height: 1.25; color: rgb(230 232 242 / 0.75); } .ds-leyenda .ds-on { color: #fff; font-weight: 600; }"
+    },
+    {
+      "name": "Franja de cifras",
+      "kind": "card",
+      "refersTo": "cifras-franja",
+      "description": "Un contenedor de hoja con celdas separadas por hilos, en lugar de tarjetas sueltas.",
+      "html": "<dl class=\"ds-cifras\"><div><dt>Requisitos aprobados</dt><dd class=\"ds-v\">4/8</dd><dd>2 observados</dd></div><div><dt>Documentos validados</dt><dd class=\"ds-v\">4/8</dd><dd>11 archivos subidos</dd></div></dl>",
+      "css": ".ds-cifras { font-family: var(--font-archivo, Archivo), ui-sans-serif, system-ui, sans-serif; display: grid; grid-template-columns: 1fr 1fr; margin: 0; width: 420px; overflow: hidden; border: 1px solid #dcd6cb; border-radius: 0.4rem; background: #fff; } .ds-cifras > div { display: flex; flex-direction: column; gap: 4px; padding: 16px; border-right: 1px solid #dcd6cb; } .ds-cifras > div:last-child { border-right: 0; } .ds-cifras dt, .ds-cifras dd { margin: 0; font-size: 13px; color: #5b5650; } .ds-cifras .ds-v { font-size: 24px; font-weight: 600; color: #1c1a19; font-stretch: 116%; letter-spacing: -0.015em; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Aviso de observación",
+      "kind": "card",
+      "refersTo": "aviso-atender",
+      "description": "Lo que hay que atender, en cochinilla tenue, con el botón atender como acción principal.",
+      "html": "<div class=\"ds-aviso\"><div><p class=\"ds-aviso-t\">Tienes una observación por atender</p><p>Falta firma o sello en: Certificado de estudios</p></div><button class=\"ds-aviso-btn\">Subir corrección</button></div>",
+      "css": ".ds-aviso { font-family: var(--font-archivo, Archivo), ui-sans-serif, system-ui, sans-serif; display: flex; align-items: center; gap: 12px; padding: 16px; border-radius: 0.4rem; background: var(--cochinilla-soft, #f6e1e4); color: var(--cochinilla, #9b1b30); } .ds-aviso > div { flex: 1; } .ds-aviso p { margin: 0; font-size: 14px; } .ds-aviso .ds-aviso-t { font-size: 16px; font-weight: 600; } .ds-aviso-btn { font-family: var(--font-archivo, Archivo), ui-sans-serif, system-ui, sans-serif; height: 36px; padding: 0 16px; border: 0; border-radius: 0.32rem; background: var(--cochinilla, #9b1b30); color: #fff; font-size: 14px; font-weight: 500; cursor: pointer; } .ds-aviso-btn:hover { background: rgb(155 27 48 / 0.9); } .ds-aviso-btn:focus-visible { outline: none; box-shadow: 0 0 0 3px rgb(74 90 150 / 0.5); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "El trámite se teje",
+    "overview": "Pallay es un mundo de telar andino aplicado a un expediente administrativo. El índigo de tinte natural enmarca (barra lateral, cabecera en el celular, el bloque de cabecera de cada expediente); el trabajo ocurre sobre urdimbre sin teñir, con hojas blancas encima. Tres tintes naturales hablan solo de estados: cochinilla para lo que hay que atender, q'olle para lo que está en curso o en revisión, chilca para lo aprobado. Ningún color se usa como adorno: si aparece un tinte, dice algo del trámite.\n\nLa firma del sistema es la banda de pallay: seis segmentos, uno por etapa, donde cada etapa cumplida es un segmento tejido, la etapa en curso está tejida a medias y las pendientes son solo hilos de urdimbre. La misma banda va grande en la cabecera del expediente, en miniatura en cada fila de la bandeja y como gráfico en el panel de Dirección; los tres roles leen el mismo objeto.\n\nLa densidad es de oficina: retícula de 4 px, filas compactas, cifras tabulares y fechas alineadas a la derecha. Una sola familia, Archivo variable, cambia de ancho según el papel: expandida en titulares, normal en el cuerpo, comprimida en códigos. Los componentes son shadcn/Base UI recoloreados al mundo, no reinventados. El sistema rechaza el panel gris de tarjetas con un acento que esta categoría suele entregar.",
+    "keyCharacteristics": [
+      "Marco índigo, campo de urdimbre, hojas blancas.",
+      "Tintes naturales reservados a estados: cochinilla atiende, q'olle avanza, chilca aprueba.",
+      "La banda de pallay como lectura única del avance, en tres tamaños de uso.",
+      "Archivo variable con eje de ancho: titulares expandidos, códigos comprimidos, cifras tabulares.",
+      "Un dato grande por pantalla y una acción principal por pantalla.",
+      "Esquinas firmes y planas; profundidad casi nula."
+    ],
+    "rules": [
+      {
+        "name": "La regla del tinte que habla",
+        "body": "Cochinilla, q'olle y chilca solo aparecen para decir un estado (atender, en curso, aprobado). Nunca como decoración, fondo de sección ni color de marca fuera de la banda y la marca.",
+        "section": "colors"
+      },
+      {
+        "name": "La regla de la tinta",
+        "body": "El texto de estado va en la versión tinta (`qolle-ink`, `chilca-ink`) o en cochinilla pura sobre su tenue; el tinte vivo de q'olle y chilca es solo superficie tejida.",
+        "section": "colors"
+      },
+      {
+        "name": "La regla del marco índigo",
+        "body": "El índigo enmarca y acciona; el trabajo se lee sobre urdimbre y hoja. No se tiñen de índigo tablas, listas ni tarjetas de contenido.",
+        "section": "colors"
+      },
+      {
+        "name": "La regla del ancho que nombra",
+        "body": "Ancho 116 % solo para display, dato y cifras; 108 % para titulares de página y tarjeta; 92 % para códigos. El cuerpo queda en 100 %.",
+        "section": "typography"
+      },
+      {
+        "name": "La regla tabular",
+        "body": "Toda cifra que se compara (días, conteos, porcentajes, fechas en columna) usa cifras tabulares y se alinea a la derecha.",
+        "section": "typography"
+      },
+      {
+        "name": "La regla del dato único",
+        "body": "Una pantalla tiene un solo dato en tamaño Dato o Display; lo demás baja a Cifra o menos.",
+        "section": "typography"
+      },
+      {
+        "name": "La regla de los campos fijos",
+        "body": "Cada expediente muestra sus datos en el mismo lugar: código EXP primero en la sublínea, etapa, modalidad, días. Las fechas y los días van siempre a la derecha.",
+        "section": "layout"
+      },
+      {
+        "name": "La regla de la fila que se apila",
+        "body": "Por debajo de md, una tabla se convierte en lista de filas apiladas sobre hoja; nunca se exige desplazamiento horizontal para leer un expediente.",
+        "section": "layout"
+      },
+      {
+        "name": "La regla del tono antes que la sombra",
+        "body": "Para separar planos se cambia de tono (urdimbre → hoja → índigo) o se tiende un hilo; no se suben sombras.",
+        "section": "elevation"
+      },
+      {
+        "name": "La regla de la esquina firme",
+        "body": "Ningún contenedor supera 0.56rem de radio; no hay pills redondas ni tarjetas blandas.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do abrir cada pantalla de expediente con el titular y, debajo, una sublínea que empieza por el código EXP en Código («EXP-2026-011 · Etapa 2 de 6 · Tesis · 104 días»).",
+      "Do dejar una sola acción principal por pantalla; si algo debe corregirse, esa acción es el botón atender en cochinilla y las demás bajan a fantasma o contorno.",
+      "Do usar el botón inverso para la acción principal dentro del bloque índigo y el fantasma inverso para las secundarias.",
+      "Do mostrar un solo dato grande por pantalla (Display o Dato) y llevar las demás cifras a la franja de cifras.",
+      "Do poner las acciones de revisión en la misma fila de la tabla que revisan.",
+      "Do sustituir las tablas por filas apiladas por debajo de md y dejar que las pestañas envuelvan en el celular.",
+      "Do acompañar cada estado con su prueba: documento, versión y fecha a la derecha en cifras tabulares.",
+      "Do usar la banda de pallay (grande, mini o como gráfico) cada vez que se muestre el avance de etapas.",
+      "Do mapear los estados siempre con el mismo tinte e icono: chilca aprueba, q'olle avanza, cochinilla atiende, urdimbre espera, índigo culmina."
+    ],
+    "donts": [
+      "Don't poner una etiqueta o «eyebrow» sobre los titulares; el titular va primero.",
+      "Don't usar cochinilla, q'olle o chilca como decoración, fondo de sección o acento de marca fuera de la banda y la marca.",
+      "Don't escribir texto en q'olle o chilca vivos; el texto de estado usa la versión tinta.",
+      "Don't armar el panel gris de tarjetas sueltas con un acento; las cifras van en una franja con hilos.",
+      "Don't añadir una segunda familia tipográfica ni una monoespaciada real; los códigos son Archivo comprimido y tabular.",
+      "Don't superar 0.56rem de radio ni redondear pills por completo.",
+      "Don't subir sombras para separar planos; se cambia de tono o se tiende un hilo.",
+      "Don't representar el avance de etapas con una barra de progreso genérica; las etapas se leen en la banda de pallay (la barra de progreso queda para porcentajes de requisitos, subidas y la ficha de investigación).",
+      "Don't animar la banda más allá del tejido de 220ms del segmento en curso, ni animarla con movimiento reducido."
+    ]
+  }
+}

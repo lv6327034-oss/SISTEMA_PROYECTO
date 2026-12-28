@@ -1,0 +1,273 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-archivo);
+  --font-mono: var(--font-archivo);
+  --font-heading: var(--font-archivo);
+  --color-indigo: var(--indigo);
+  --color-urdimbre: var(--urdimbre);
+  --color-cochinilla: var(--cochinilla);
+  --color-cochinilla-soft: var(--cochinilla-soft);
+  --color-qolle: var(--qolle);
+  --color-qolle-ink: var(--qolle-ink);
+  --color-qolle-soft: var(--qolle-soft);
+  --color-chilca: var(--chilca);
+  --color-chilca-ink: var(--chilca-ink);
+  --color-chilca-soft: var(--chilca-soft);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  /* Pallay: índigo de la barra, urdimbre sin teñir de fondo y tintes naturales para los estados */
+  --indigo: #1e2a57;
+  --indigo-2: #2a376b;
+  --urdimbre: #f4f2ed;
+  --cochinilla: #9b1b30;
+  --cochinilla-soft: #f6e1e4;
+  --qolle: #e2a42b;
+  --qolle-ink: #7a4f00;
+  --qolle-soft: #fbefd3;
+  --chilca: #4e7d3a;
+  --chilca-ink: #2f5a22;
+  --chilca-soft: #e3eedc;
+
+  --background: var(--urdimbre);
+  --foreground: #1c1a19;
+  --card: #ffffff;
+  --card-foreground: #1c1a19;
+  --popover: #ffffff;
+  --popover-foreground: #1c1a19;
+  --primary: var(--indigo);
+  --primary-foreground: #f7f6f2;
+  --secondary: #e9e5dc;
+  --secondary-foreground: #1c1a19;
+  --muted: #ebe7df;
+  --muted-foreground: #5b5650;
+  --accent: #ebe7df;
+  --accent-foreground: #1c1a19;
+  --destructive: var(--cochinilla);
+  --border: #dcd6cb;
+  --input: #d2cbbf;
+  --ring: #4a5a96;
+  --chart-1: var(--indigo);
+  --chart-2: var(--cochinilla);
+  --chart-3: var(--qolle);
+  --chart-4: var(--chilca);
+  --chart-5: #b9b1a3;
+  --radius: 0.4rem;
+  --sidebar: var(--indigo);
+  --sidebar-foreground: #e6e8f2;
+  --sidebar-primary: var(--qolle);
+  --sidebar-primary-foreground: var(--indigo);
+  --sidebar-accent: var(--indigo-2);
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #2f3c72;
+  --sidebar-ring: #8d9bd0;
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+    -webkit-tap-highlight-color: transparent;
+  }
+  h1, h2, h3 {
+    font-stretch: 108%;
+    text-wrap: balance;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--qolle) 55%, white);
+    color: var(--indigo);
+  }
+  input, textarea {
+    caret-color: var(--cochinilla);
+  }
+  a {
+    text-underline-offset: 4px;
+  }
+  * {
+    scrollbar-color: #c7bfb1 transparent;
+    scrollbar-width: thin;
+  }
+  :focus-visible {
+    outline-color: var(--ring);
+  }
+}
+
+/* Códigos (EXP-2026-014, N.° de registro): Archivo con cifras tabulares, un poco comprimido */
+@utility font-mono {
+  font-family: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-stretch: 92%;
+  letter-spacing: 0.01em;
+}
+
+@utility font-display {
+  font-stretch: 116%;
+  letter-spacing: -0.015em;
+}
+
+/* Banda de pallay: cada etapa completada es un segmento tejido */
+@layer components {
+  .pallay-seg {
+    position: relative;
+    overflow: hidden;
+    border-radius: 2px;
+  }
+  .pallay-seg[data-estado="pendiente"] {
+    background: repeating-linear-gradient(90deg, var(--warp) 0 1px, transparent 1px 5px);
+  }
+  .pallay-tejido {
+    position: absolute;
+    inset: 0;
+  }
+  .pallay-seg[data-estado="en_curso"] .pallay-tejido {
+    right: 50%;
+    animation: pallay-tejer 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .pallay-seg[data-estado="en_curso"] {
+    background: repeating-linear-gradient(90deg, var(--warp) 0 1px, transparent 1px 5px);
+  }
+  @keyframes pallay-tejer {
+    from { clip-path: inset(0 100% 0 0); }
+    to { clip-path: inset(0 0 0 0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pallay-seg[data-estado="en_curso"] .pallay-tejido { animation: none; }
+  }
+  /* Motivos tejidos con orillas (listas) arriba y abajo:
+     m0 rombo (cochinilla + q'olle), m1 k'ewe en zigzag (chilca + urdimbre), m2 escalonado (q'olle + cochinilla) */
+  .pallay-m0 {
+    background:
+      linear-gradient(var(--qolle) 0 0) top / 100% var(--orilla, 3px) no-repeat,
+      linear-gradient(var(--qolle) 0 0) bottom / 100% var(--orilla, 3px) no-repeat,
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%239b1b30'/%3E%3Cpath d='M12 3 21 12 12 21 3 12Z' fill='%23e2a42b'/%3E%3Cpath d='M12 7.5 16.5 12 12 16.5 7.5 12Z' fill='%239b1b30'/%3E%3Cpath d='M12 10.5 13.5 12 12 13.5 10.5 12Z' fill='%23f4f2ed'/%3E%3C/svg%3E") center / auto calc(100% - 2 * var(--orilla, 3px)) repeat-x,
+      var(--cochinilla);
+  }
+  .pallay-m1 {
+    background:
+      linear-gradient(var(--urdimbre) 0 0) top / 100% var(--orilla, 3px) no-repeat,
+      linear-gradient(var(--urdimbre) 0 0) bottom / 100% var(--orilla, 3px) no-repeat,
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%234e7d3a'/%3E%3Cpath d='M0 16 6 7 12 16 18 7 24 16' fill='none' stroke='%23f4f2ed' stroke-width='3.2'/%3E%3Cpath d='M0 22 6 13 12 22 18 13 24 22' fill='none' stroke='%23e2a42b' stroke-width='1.6'/%3E%3C/svg%3E") center / auto calc(100% - 2 * var(--orilla, 3px)) repeat-x,
+      var(--chilca);
+  }
+  .pallay-m2 {
+    background:
+      linear-gradient(var(--cochinilla) 0 0) top / 100% var(--orilla, 3px) no-repeat,
+      linear-gradient(var(--cochinilla) 0 0) bottom / 100% var(--orilla, 3px) no-repeat,
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23e2a42b'/%3E%3Cpath d='M2 20H22V16H18V12H15V8H9V12H6V16H2Z' fill='%239b1b30'/%3E%3Cpath d='M10 12H14V16H10Z' fill='%231e2a57'/%3E%3C/svg%3E") center / auto calc(100% - 2 * var(--orilla, 3px)) repeat-x,
+      var(--qolle);
+  }
+}
+
+/* Esqueletos de carga (src/components/esqueleto.tsx).
+   Sin capa a propósito: debe ganarle a la utilidad animate-pulse de <Skeleton>.
+   - Aparecen tras 120 ms: si la página llega antes, no hay parpadeo.
+   - Un solo brillo recorre la pantalla (background-attachment: fixed), no cada barra por su cuenta. */
+.esqueleto {
+  animation: esqueleto-aparecer 220ms ease-out 120ms both;
+}
+.esqueleto [data-slot="skeleton"] {
+  --brillo: rgb(255 255 255 / 0.45);
+  background-image: linear-gradient(90deg, transparent 0, var(--brillo) 50%, transparent 100%);
+  background-size: 40vw 100%;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  animation: esqueleto-brillo 1.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+.esqueleto-oscuro [data-slot="skeleton"] {
+  --brillo: rgb(255 255 255 / 0.09);
+}
+@keyframes esqueleto-aparecer {
+  from { opacity: 0; }
+}
+@keyframes esqueleto-brillo {
+  from { background-position: -40vw 0; }
+  to { background-position: 140vw 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .esqueleto [data-slot="skeleton"] {
+    animation: none;
+    background-image: none;
+  }
+}
